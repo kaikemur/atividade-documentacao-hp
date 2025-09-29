@@ -1,0 +1,24 @@
+{
+  "name": "atividade-harry-potter",
+  "version": "1.0.0",
+  "description": "atividade de delete sobre harry poter",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev":"cls && nodemon server.js"
+  },
+  "keywords": [
+    "node",
+    "json",
+    "harry-poter",
+    "delete"
+  ],
+  "author": "kaike",
+  "license": "MIT",
+  "dependencies": {
+    "dotenv": "^17.2.2",
+    "express": "^5.1.0",
+    "nodemon": "^3.1.10"
+  }
+}
